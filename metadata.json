@@ -1,0 +1,6 @@
+{
+  "name": "Centre of Focus",
+  "description": "A premium, modern animated task manager with beautiful productivity analytics, custom theme customization, Pomodoro timer, streaks, and server-side Gemini task suggestions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
